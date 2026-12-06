@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-labelledby="title desc">
+<title id="title">Two graphs disproving the conjecture</title>
+<desc id="desc">Graph G is a path of five vertices. Graph H is K4 with a fifth vertex u connected to p and q. Blue vertices qualify for the outgoing neighbourhood; orange vertices are the selected sources.</desc>
+<rect width="860" height="330" rx="15" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" fill="#17243a" text-anchor="middle">
+<text x="225" y="36" font-size="20" font-weight="bold">G: path P₅</text>
+<text x="640" y="36" font-size="20" font-weight="bold">H: K₄ plus a vertex</text>
+<path d="M430 20 V285" stroke="#d3dce6"/>
+<g stroke="#64748b" stroke-width="2.4">
+<path d="M65 145 H385"/>
+<path d="M570 132 H710 V225 H570 Z M570 132 L710 225 M710 132 L570 225 M570 132 L640 72 L710 132" fill="none"/>
+</g>
+<circle cx="65" cy="145" r="17" fill="#b45309"/><text x="65" y="150" font-size="15" font-weight="bold" fill="white">v</text>
+<circle cx="145" cy="145" r="17" fill="#1769aa"/><text x="145" y="150" font-size="15" font-weight="bold" fill="white">a</text>
+<circle cx="225" cy="145" r="17" fill="#536477"/><text x="225" y="150" font-size="15" font-weight="bold" fill="white">b</text>
+<circle cx="305" cy="145" r="17" fill="#536477"/><text x="305" y="150" font-size="15" font-weight="bold" fill="white">c</text>
+<circle cx="385" cy="145" r="17" fill="#536477"/><text x="385" y="150" font-size="15" font-weight="bold" fill="white">d</text>
+<circle cx="640" cy="72" r="17" fill="#b45309"/><text x="640" y="77" font-size="15" font-weight="bold" fill="white">u</text>
+<circle cx="570" cy="132" r="17" fill="#536477"/><text x="570" y="137" font-size="15" font-weight="bold" fill="white">p</text>
+<circle cx="710" cy="132" r="17" fill="#536477"/><text x="710" y="137" font-size="15" font-weight="bold" fill="white">q</text>
+<circle cx="570" cy="225" r="17" fill="#1769aa"/><text x="570" y="230" font-size="15" font-weight="bold" fill="white">r</text>
+<circle cx="710" cy="225" r="17" fill="#1769aa"/><text x="710" y="230" font-size="15" font-weight="bold" fill="white">s</text>
+<text x="225" y="235" font-size="16">deg(v) = 1; outgoing size = 1</text>
+<text x="640" y="270" font-size="16">deg(u) = 2; outgoing size = 2</text>
+<circle cx="195" cy="305" r="8" fill="#b45309"/><text x="210" y="310" text-anchor="start" font-size="13">Selected vertex</text>
+<circle cx="365" cy="305" r="8" fill="#1769aa"/><text x="380" y="310" text-anchor="start" font-size="13">Outgoing neighbour</text>
+<circle cx="570" cy="305" r="8" fill="#536477"/><text x="585" y="310" text-anchor="start" font-size="13">Other vertex</text>
+</g></svg>
