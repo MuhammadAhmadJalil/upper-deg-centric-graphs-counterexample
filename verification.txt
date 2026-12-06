@@ -1,0 +1,13 @@
+Vertex v: degree 1
+  a: distance=1, degree=2, qualifies=True
+  b: distance=2, degree=2, qualifies=False
+  c: distance=3, degree=2, qualifies=False
+  d: distance=4, degree=1, qualifies=False
+  Outgoing neighbourhood: ['a']; size=1
+Vertex u: degree 2
+  p: distance=1, degree=4, qualifies=False
+  q: distance=1, degree=4, qualifies=False
+  r: distance=2, degree=3, qualifies=True
+  s: distance=2, degree=3, qualifies=True
+  Outgoing neighbourhood: ['r', 's']; size=2
+Verified: the hypothesis holds, but the proposed conclusion fails.
