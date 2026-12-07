@@ -79,6 +79,3 @@ T. T. Thalavayalil, J. Kok and S. Naduvath, “A study on upper deg-centric grap
 - [Original journal article (PDF)](https://jaem.isikun.edu.tr/web/images/articles/vol.15.no.7/17.pdf)
 - [Institutional repository record](https://belgelik.isikun.edu.tr/xmlui/handle/iubelgelik/6932)
 
-## Status and acknowledgement
-
-This is an informal mathematical note, not a peer-reviewed publication. AI assistance (ChatGPT) was used to develop and check the counterexample and prepare this repository. No claim of priority or originality is made; previous literature may contain a related example. Feedback and corrections are welcome.
